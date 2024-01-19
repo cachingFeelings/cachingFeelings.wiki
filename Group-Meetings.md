@@ -1,6 +1,6 @@
 # Sprint 1
 
-#### January 18th, 2024
+### January 18th, 2024
 - Participants: all team members
 - What was discussed:
   - Decided on a project idea

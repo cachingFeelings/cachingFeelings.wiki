@@ -4,3 +4,5 @@
 - Participants:
 - Time: 
 - Discussed:
+ - Scheduled next meeting time:
+ - Scheduled end of sprint meeting time with TA: 

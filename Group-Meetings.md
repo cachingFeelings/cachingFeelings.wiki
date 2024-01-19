@@ -1,5 +1,3 @@
-# Meeting Minutes
-
 ## Sprint 1
 
 #### January 18th, 2024

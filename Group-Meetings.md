@@ -5,3 +5,5 @@
 - What was discussed:
   - Decided on a project idea
   - Decided on which software we will be using: github, google docs, miro, teams
+
+### January TBD

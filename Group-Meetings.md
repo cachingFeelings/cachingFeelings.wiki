@@ -1,4 +1,4 @@
-## Sprint 1
+# Sprint 1
 
 #### January 18th, 2024
 - Participants: all team members

@@ -10,3 +10,7 @@
 ### January 23nd, 2024
 - Participants: all team members 
 - Time: 12:45-2:30
+- What was discussed:
+  - Finalized features 
+  - Finalized project name and created logo 
+  - Divided work amongst group members 

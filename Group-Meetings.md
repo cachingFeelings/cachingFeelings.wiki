@@ -7,5 +7,6 @@
   - Decided on a project idea
   - Decided on which software we will be using: github, google docs, miro, teams
 
-### January 22nd, 2024
-- Participants:
+### January 23nd, 2024
+- Participants: all team members 
+- Time: 12:45-2:30

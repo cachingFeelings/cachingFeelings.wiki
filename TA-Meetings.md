@@ -12,10 +12,24 @@
   - Hosting can be done anywhere but he is familiar with Java Springboard
 
 ### January 28th, 2024
-- Participants: Breanna, Digyuan, Joy, Dan 
+- Participants: Breanna, Dingyuan, Joy, Dan 
 - Time: 1pm-1:30pm 
 - Discussed:
   - Reviewed features we had selected 
   - Confirmed expectations and requirements for the project
     - 5 functional features, 1 non-functional
-    - No guideline for # of user stories per feature, each user story should be able to completed within a sprint  
+    - No guideline for # of user stories per feature, each user story should be able to completed within a sprint 
+
+# Sprint 2
+
+### February 12th, 2024 
+- Participants: Breanna, Dingyuan, Dan 
+- Discussed:
+  - Meet the new TA 
+  - Discussed his availability, only available Monday-Tuesday after 3pm, sometimes Wednesday/Thursday 
+  - Clarified how many features we are expected to complete 
+  - Went over the rubric 
+  - Need to schedule a meeting after the submission to review CI/CD, will create a pull request and will go through the entire process together to confirm it is working
+  - Only one meeting per sprint 
+  - Give him a test interface 
+- Next meeting: February 19th, 2024

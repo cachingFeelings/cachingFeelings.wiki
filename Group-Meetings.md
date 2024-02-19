@@ -27,13 +27,15 @@
 ### February 13th, 2024
 - Participants: all team members
 - Time: 12:30-2:00pm
+- Location: Eng Library 
 - What was discussed:
   - Decided what to include in sign up page: decided on username, email, postal code (for location matching), birthday (for age matching), which questions to ask to match users appropriately and how to make dating preferences inclusive
   - Worked on high fidelity UI diagram together using Figma, polished the home page and landing page design
 
 ### February 15th, 2024
 - Participants: all team members
-- Time: 12:30-1:00pm
+- Time: 12:30-2:00pm
+- Eng Library 
 - What was discussed:
   - Set timeline for work completion and distributed work amongst members as follows:
     - Breanna: login/sign up front end 
@@ -41,3 +43,5 @@
     - Dan: settings page front end 
     - Rahul: backend 
     - Joy: CI workflow 
+  - Discussed which software we want to use for sequence diagrams. Debated between Mira, Milanote and markdown. Decided on markdown using mermaid d/t its simplicity. 
+  - Discussed format of API requests for login: user posts username password, server recv, hash pass, and find user in db, once authenticated create a JWT for this session which the user uses for all incoming requests

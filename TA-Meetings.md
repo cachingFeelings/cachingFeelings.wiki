@@ -25,11 +25,10 @@
 ### February 12th, 2024 
 - Participants: Breanna, Dingyuan, Dan 
 - Discussed:
-  - Meet the new TA 
+  - Brief introduction with the new TA 
+  - Prefers only one meeting per sprint 
   - Discussed his availability, only available Monday-Tuesday after 3pm, sometimes Wednesday/Thursday 
-  - Clarified how many features we are expected to complete 
-  - Went over the rubric 
-  - Need to schedule a meeting after the submission to review CI/CD, will create a pull request and will go through the entire process together to confirm it is working
-  - Only one meeting per sprint 
-  - Give him a test interface 
-- Next meeting: February 19th, 2024
+  - Clarified how many features we are expected to complete (minimum half of the features should be completed) 
+  - Went over each segment of the rubric 
+  - TA reminded us to schedule a meeting after the submission to review CI/CD where he will create a pull request and will go through the entire process together to confirm it is working 
+- Next meeting: February 26th, 2024

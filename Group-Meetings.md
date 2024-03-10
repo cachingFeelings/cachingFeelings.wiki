@@ -45,3 +45,10 @@
     - Joy: CI workflow 
   - Discussed which software we want to use for sequence diagrams. Debated between Mira, Milanote and markdown. Decided on markdown using mermaid d/t its simplicity. 
   - Discussed format of API requests for login: user posts username password, server recv, hash pass, and find user in db, once authenticated create a JWT for this session which the user uses for all incoming requests
+
+# Sprint 3
+
+### March 10th, 2024
+- Participants: all group members
+- Discord
+- What was discussed:

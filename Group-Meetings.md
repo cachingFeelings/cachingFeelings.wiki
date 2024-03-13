@@ -48,6 +48,13 @@
 
 # Sprint 3
 
+
+### February 29, 2024
+- Participants: all group members
+- In Person + Some Members on Discord
+- What was discussed:
+
+
 ### March 10th, 2024
 - Participants: all group members
 - Discord
